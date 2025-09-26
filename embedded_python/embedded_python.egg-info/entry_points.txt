@@ -1,0 +1,2 @@
+[console_scripts]
+embedded-python = embedded_python.runner:main

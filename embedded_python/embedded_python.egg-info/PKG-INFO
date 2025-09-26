@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: embedded_python
+Version: 0.1.0
+Summary: Run MicroPython scripts from a virtual environment
+Author: Your Name
+Dynamic: author
+Dynamic: summary
